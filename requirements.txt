@@ -1,0 +1,17 @@
+# Python dependencies for AI Employee System
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+watchdog>=3.0.0      # File system monitoring for watcher.py
+
+# Optional: For enhanced AI features (uncomment if using AI APIs)
+# openai>=1.0.0      # For OpenAI API integration (summaries, NLP)
+# anthropic>=0.8.0   # For Claude API integration
+
+# Optional: For better text processing
+# nltk>=3.8.0        # Natural language processing
+# textblob>=0.17.0   # Simple text analysis
+
+# Development & Testing
+# pytest>=7.0.0      # Testing framework
+# black>=23.0.0      # Code formatter
